@@ -1,0 +1,26 @@
+[expert] zariadenie: cuda (NVIDIA RTX 500 Ada Generation Laptop GPU)
+[expert]   100,000 krokov | eps 0.755 | loss 0.0015 | Q +0.341 | train 0.06 | val 0.137 (best 0.137) | 2.5 min
+[expert]   200,000 krokov | eps 0.510 | loss 0.0012 | Q +0.268 | train 0.14 | val 0.068 (best 0.137) | 5.7 min
+[expert]   300,000 krokov | eps 0.265 | loss 0.0010 | Q +0.245 | train 0.33 | val 0.231 (best 0.231) | 8.2 min
+[expert]   400,000 krokov | eps 0.020 | loss 0.0008 | Q +0.241 | train 0.76 | val 0.651 (best 0.651) | 10.2 min
+[expert]   500,000 krokov | eps 0.020 | loss 0.0007 | Q +0.240 | train 0.95 | val 0.397 (best 0.651) | 12.2 min
+[expert]   600,000 krokov | eps 0.020 | loss 0.0006 | Q +0.241 | train 0.92 | val 0.619 (best 0.651) | 14.2 min
+[expert]   700,000 krokov | eps 0.020 | loss 0.0005 | Q +0.259 | train 0.96 | val 0.436 (best 0.651) | 16.2 min
+[expert]   800,000 krokov | eps 0.020 | loss 0.0003 | Q +0.261 | train 0.93 | val 0.388 (best 0.651) | 18.3 min
+[expert]   900,000 krokov | eps 0.020 | loss 0.0003 | Q +0.256 | train 0.88 | val 0.496 (best 0.651) | 20.3 min
+[expert] 1,000,000 krokov | eps 0.020 | loss 0.0003 | Q +0.252 | train 0.61 | val 0.607 (best 0.651) | 22.3 min
+[expert] 1,100,000 krokov | eps 0.020 | loss 0.0003 | Q +0.246 | train 0.79 | val 0.896 (best 0.896) | 24.3 min
+[expert] 1,200,000 krokov | eps 0.020 | loss 0.0003 | Q +0.244 | train 0.79 | val 0.745 (best 0.896) | 26.3 min
+[expert] 1,300,000 krokov | eps 0.020 | loss 0.0004 | Q +0.245 | train 0.65 | val 0.285 (best 0.896) | 28.3 min
+[expert] 1,400,000 krokov | eps 0.020 | loss 0.0004 | Q +0.253 | train 0.71 | val 0.803 (best 0.896) | 30.4 min
+[expert] 1,500,000 krokov | eps 0.020 | loss 0.0004 | Q +0.265 | train 0.80 | val 0.421 (best 0.896) | 32.5 min
+[expert] 1,600,000 krokov | eps 0.020 | loss 0.0004 | Q +0.276 | train 0.86 | val 0.888 (best 0.896) | 34.5 min
+[expert] 1,700,000 krokov | eps 0.020 | loss 0.0004 | Q +0.273 | train 0.84 | val 0.360 (best 0.896) | 36.6 min
+[expert] 1,800,000 krokov | eps 0.020 | loss 0.0004 | Q +0.276 | train 0.71 | val 0.684 (best 0.896) | 38.7 min
+[expert] 1,900,000 krokov | eps 0.020 | loss 0.0004 | Q +0.285 | train 0.73 | val 0.444 (best 0.896) | 40.8 min
+[expert] 2,000,000 krokov | eps 0.020 | loss 0.0004 | Q +0.283 | train 0.82 | val 0.300 (best 0.896) | 42.8 min
+[expert] 2,100,000 krokov | eps 0.020 | loss 0.0005 | Q +0.273 | train 0.58 | val 0.215 (best 0.896) | 44.9 min
+[expert] 2,200,000 krokov | eps 0.020 | loss 0.0004 | Q +0.265 | train 0.73 | val 0.531 (best 0.896) | 47.0 min
+[expert] 2,300,000 krokov | eps 0.020 | loss 0.0004 | Q +0.256 | train 0.58 | val 0.204 (best 0.896) | 49.1 min
+[expert] early stopping – validácia sa nezlepšila 12x po sebe.
+[expert] hotovo za 49.1 min, najlepšia validácia 0.896

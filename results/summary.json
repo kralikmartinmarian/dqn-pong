@@ -1,0 +1,236 @@
+{
+  "device": "NVIDIA RTX 500 Ada Generation Laptop GPU",
+  "training": {
+    "novice": {
+      "steps": 175008,
+      "minutes": 7.376666666666667,
+      "best_val": 0.43069523630730083,
+      "best_step": 150016,
+      "final_val": 0.38268110122897614
+    },
+    "expert": {
+      "steps": 2100000,
+      "minutes": 49.218333333333334,
+      "best_val": 0.8785362689090913,
+      "best_step": 600000,
+      "final_val": 0.6689411096288808
+    }
+  },
+  "test_suite": {
+    "novice": {
+      "tracker_75": 0.49411764705882355,
+      "predictor_65": 0.2896551724137931,
+      "tracker_fast": 0.22929936305732485,
+      "predictor_perfect": 0.0,
+      "predictor_small_paddle": 0.0,
+      "predictor_fast_ball": 0.005681818181818182,
+      "sluggish_noisy": 0.8533724340175953,
+      "PRIEMER": 0.267446633532765
+    },
+    "novice_rally": {
+      "tracker_75": 7.735294117647059,
+      "predictor_65": 9.841379310344827,
+      "tracker_fast": 8.770700636942674,
+      "predictor_perfect": 9.97887323943662,
+      "predictor_small_paddle": 11.814516129032258,
+      "predictor_fast_ball": 10.75,
+      "sluggish_noisy": 3.026392961876833
+    },
+    "novice_qbias": {
+      "tracker_75": 0.29041334986686707,
+      "predictor_65": 0.3132484257221222,
+      "tracker_fast": 0.3341834843158722,
+      "predictor_perfect": 0.3643397092819214,
+      "predictor_small_paddle": 0.3362096846103668,
+      "predictor_fast_ball": 0.361507385969162,
+      "sluggish_noisy": 0.19068364799022675
+    },
+    "expert": {
+      "tracker_75": 0.8125,
+      "predictor_65": 0.9047619047619048,
+      "tracker_fast": 0.4772727272727273,
+      "predictor_perfect": 0.0,
+      "predictor_small_paddle": 0.10810810810810811,
+      "predictor_fast_ball": 0.3076923076923077,
+      "sluggish_noisy": 0.9669421487603306,
+      "PRIEMER": 0.5110395995136254
+    },
+    "expert_rally": {
+      "tracker_75": 11.6796875,
+      "predictor_65": 15.59047619047619,
+      "tracker_fast": 40.34090909090909,
+      "predictor_perfect": 215.66666666666666,
+      "predictor_small_paddle": 50.189189189189186,
+      "predictor_fast_ball": 96.3076923076923,
+      "sluggish_noisy": 2.8292011019283745
+    },
+    "expert_qbias": {
+      "tracker_75": 0.18423493206501007,
+      "predictor_65": 0.18425467610359192,
+      "tracker_fast": 0.262810081243515,
+      "predictor_perfect": 0.24904416501522064,
+      "predictor_small_paddle": 0.2648017704486847,
+      "predictor_fast_ball": 0.21724604070186615,
+      "sluggish_noisy": 0.03042615018785
+    }
+  },
+  "head_to_head": {
+    "expert_point_winrate": 0.832,
+    "points": 1000,
+    "expert_left": 0.8489065606361829,
+    "expert_right": 0.8148893360160966
+  },
+  "expert_progress": [
+    [
+      0.1,
+      0.7433333333333333
+    ],
+    [
+      0.2,
+      0.9157894736842105
+    ],
+    [
+      0.3,
+      0.8855721393034826
+    ],
+    [
+      0.4,
+      0.9330357142857143
+    ],
+    [
+      0.5,
+      0.5373134328358209
+    ],
+    [
+      0.6,
+      0.8347826086956521
+    ],
+    [
+      0.7,
+      0.8306451612903226
+    ],
+    [
+      0.8,
+      0.7730496453900709
+    ],
+    [
+      0.9,
+      0.5966386554621849
+    ],
+    [
+      1.0,
+      0.6033057851239669
+    ],
+    [
+      1.1,
+      0.6482758620689655
+    ],
+    [
+      1.2,
+      0.4594594594594595
+    ],
+    [
+      1.3,
+      0.7457627118644068
+    ],
+    [
+      1.4,
+      0.5652173913043478
+    ],
+    [
+      1.5,
+      0.6911764705882353
+    ],
+    [
+      1.6,
+      0.8125
+    ],
+    [
+      1.7,
+      0.8743169398907104
+    ],
+    [
+      1.8,
+      0.7037037037037037
+    ],
+    [
+      1.9,
+      0.861271676300578
+    ],
+    [
+      2.0,
+      0.8811881188118812
+    ],
+    [
+      2.1,
+      0.8160919540229885
+    ],
+    [
+      2.1,
+      0.8160919540229885
+    ]
+  ],
+  "saliency": {
+    "novice": {
+      "ball_x": 0.15491268038749695,
+      "ball_y": 0.11616148799657822,
+      "ball_vx": 0.13388895988464355,
+      "ball_vy": 0.1537204533815384,
+      "own_y": 0.11579015105962753,
+      "opp_y": 0.10126908123493195,
+      "dy_ball_own": 0.1420029252767563,
+      "paddle_h": 0.08225420117378235
+    },
+    "expert": {
+      "ball_x": 0.16165971755981445,
+      "ball_y": 0.12614445388317108,
+      "ball_vx": 0.13529524207115173,
+      "ball_vy": 0.16434797644615173,
+      "own_y": 0.08436170965433121,
+      "opp_y": 0.17071177065372467,
+      "dy_ball_own": 0.10518360137939453,
+      "paddle_h": 0.052295442670583725
+    }
+  },
+  "neurons": {
+    "novice": {
+      "h1": 0.046875,
+      "h2": 0.0,
+      "h2_mean_active": 0.595734715461731,
+      "pca_evr": [
+        0.47522586584091187,
+        0.1312096267938614
+      ]
+    },
+    "expert": {
+      "h1": 0.0,
+      "h2": 0.0078125,
+      "h2_mean_active": 0.23480208218097687,
+      "pca_evr": [
+        0.42271459102630615,
+        0.17531132698059082
+      ]
+    }
+  },
+  "latency_ms_batch9": {
+    "cuda": {
+      "ms": 0.4832165999978315,
+      "device": "ONNX Runtime / CUDAExecutionProvider"
+    },
+    "tensorrt": {
+      "error": "Žiadny backend nefunguje pre models/expert.onnx: TensorrtExecutionProvider sa nenačítal (chýbajú knižnice?)"
+    },
+    "npu": {
+      "ms": 0.5412217999983113,
+      "device": "OpenVINO / Intel(R) AI Boost"
+    },
+    "ov-gpu": {
+      "ms": 0.5112090000038734,
+      "device": "OpenVINO / Intel(R) Arc(TM) Graphics (iGPU)"
+    },
+    "cpu": {
+      "ms": 0.10510339999746066,
+      "device": "ONNX Runtime / CPUExecutionProvider"
+    }
+  }
+}

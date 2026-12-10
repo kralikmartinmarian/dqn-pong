@@ -1,0 +1,11 @@
+# PyTorch s CUDA sa inštaluje zvlášť:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+numpy
+pygame-ce
+matplotlib
+pandas
+tabulate
+onnx
+onnxscript
+onnxruntime-gpu
+openvino

@@ -1,0 +1,16 @@
+[novice] zariadenie: cuda (NVIDIA RTX 500 Ada Generation Laptop GPU)
+[novice]    12,512 krokov | eps 0.884 | loss 0.0000 | Q +0.000 | train 0.03 | val 0.000 (best 0.000) | 0.1 min
+[novice]    25,024 krokov | eps 0.767 | loss 0.0174 | Q +0.472 | train 0.01 | val 0.000 (best 0.000) | 0.3 min
+[novice]    37,504 krokov | eps 0.650 | loss 0.0018 | Q +0.359 | train 0.02 | val 0.011 (best 0.011) | 0.8 min
+[novice]    50,016 krokov | eps 0.533 | loss 0.0012 | Q +0.278 | train 0.11 | val 0.025 (best 0.025) | 1.3 min
+[novice]    62,528 krokov | eps 0.417 | loss 0.0013 | Q +0.286 | train 0.18 | val 0.147 (best 0.147) | 1.9 min
+[novice]    75,008 krokov | eps 0.300 | loss 0.0013 | Q +0.311 | train 0.54 | val 0.197 (best 0.197) | 2.6 min
+[novice]    87,520 krokov | eps 0.183 | loss 0.0013 | Q +0.319 | train 0.24 | val 0.109 (best 0.197) | 3.1 min
+[novice]   100,000 krokov | eps 0.067 | loss 0.0011 | Q +0.307 | train 0.38 | val 0.097 (best 0.197) | 3.7 min
+[novice]   112,512 krokov | eps 0.020 | loss 0.0009 | Q +0.296 | train 0.40 | val 0.106 (best 0.197) | 4.2 min
+[novice]   125,024 krokov | eps 0.020 | loss 0.0009 | Q +0.282 | train 0.64 | val 0.114 (best 0.197) | 4.8 min
+[novice]   137,504 krokov | eps 0.020 | loss 0.0008 | Q +0.273 | train 0.83 | val 0.573 (best 0.573) | 5.3 min
+[novice]   150,016 krokov | eps 0.020 | loss 0.0008 | Q +0.262 | train 0.67 | val 0.248 (best 0.573) | 5.8 min
+[novice]   162,528 krokov | eps 0.020 | loss 0.0008 | Q +0.256 | train 0.43 | val 0.182 (best 0.573) | 6.4 min
+[novice]   175,008 krokov | eps 0.020 | loss 0.0007 | Q +0.253 | train 0.71 | val 0.256 (best 0.573) | 6.9 min
+[novice] hotovo za 6.9 min, najlepšia validácia 0.573
